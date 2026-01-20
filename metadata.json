@@ -1,0 +1,5 @@
+{
+  "name": "VideoScribe AI",
+  "description": "Generate high-quality English transcripts from YouTube and TikTok videos using Gemini 3 Flash with Search Grounding.",
+  "requestFramePermissions": []
+}
